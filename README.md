@@ -3,7 +3,7 @@ Bil468 Dönem Projesi Grup No:3
 Furkan Taşdemir
 Mehmet Safa Öztürkoğlu
 
-Project Report: [Bone Fracture Diagnosis.pdf](https://github.com/user-attachments/files/18656786/Bone.Fracture.Diagnosis.pdf)
+Project Report (IEEE format): [Bone Fracture Diagnosis (PDF)](report/Bone.Fracture.Diagnosis.pdf)
 
 
 Dijital radyografi, kemik kırıklarının teşhisi için en yaygın ve uygun maliyetli standartlardan biridir. 
